@@ -1,0 +1,93 @@
+.form {
+  max-width: 600px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.pricing-section {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.pricing-section h3 {
+  margin-top: 0;
+}
+
+.events-list {
+  display: grid;
+  gap: 20px;
+}
+
+.event-item {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.event-info {
+  flex: 1;
+}
+
+.event-info h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.event-info p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.event-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: 20px;
+}
+
+.analytics-card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.analytics-card h3 {
+  margin-top: 0;
+  color: #666;
+}
+
+.revenue-amount {
+  font-size: 48px;
+  font-weight: bold;
+  color: #28a745;
+  margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .event-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .event-actions {
+    margin-left: 0;
+    margin-top: 15px;
+    width: 100%;
+  }
+
+  .event-actions button {
+    width: 100%;
+  }
+}
